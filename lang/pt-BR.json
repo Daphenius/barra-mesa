@@ -1,0 +1,41 @@
+{
+  "BARRAMESA": {
+    "Ponteiro": "Selecionar",
+    "Menu": {
+      "Nome": "Organizar a barra da cena",
+      "Botao": "Organizar botões",
+      "Dica": "Escolha a ordem dos grupos e dos botões da barra de controles da cena, mude botões de grupo, crie grupos seus e esconda o que não usa. Vale para todos no mundo."
+    },
+    "Janela": {
+      "Titulo": "Organizar a barra da cena",
+      "Dica": "Arraste os grupos para mudar a ordem. Clique num grupo para ver os botões dele: arraste para mudar a ordem, ou solte num grupo da esquerda para levar o botão para lá. O olho esconde o botão.",
+      "Grupos": "Grupos",
+      "ComoFica": "Como fica",
+      "Restaurar": "Restaurar padrão",
+      "Cancelar": "Fechar",
+      "Salvar": "Salvar",
+      "Salvo": "Barra da cena organizada para todos.",
+      "SemBarra": "A barra da cena ainda não foi montada. Abra uma cena e tente de novo."
+    },
+    "Grupo": {
+      "Dica": "Clique para ver os botões. Arraste para mudar a ordem.",
+      "Novo": "Novo grupo",
+      "NovoNome": "Meus módulos",
+      "Nome": "Nome do grupo",
+      "Apagar": "Apagar grupo",
+      "Vazio": "Arraste botões de outros grupos para cá."
+    },
+    "Tipo": {
+      "Botao": "Botão",
+      "Alterna": "Liga/desliga",
+      "Ferramenta": "Ferramenta"
+    },
+    "Botao": {
+      "Veio": "veio de {grupo}",
+      "Fixo": "Ferramenta do próprio grupo: muda de posição, mas não de grupo.",
+      "Esconder": "Esconder da barra",
+      "Mostrar": "Mostrar na barra",
+      "NaoMuda": "Esta ferramenta trabalha com o grupo dela e não pode mudar de grupo. Só botões e atalhos mudam."
+    }
+  }
+}
