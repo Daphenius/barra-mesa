@@ -1,0 +1,41 @@
+{
+  "BARRAMESA": {
+    "Ponteiro": "Select",
+    "Menu": {
+      "Nome": "Organize the scene controls",
+      "Botao": "Organize buttons",
+      "Dica": "Choose the order of the scene control groups and buttons, move buttons between groups, create your own groups and hide what you don't use. Applies to everyone in the world."
+    },
+    "Janela": {
+      "Titulo": "Organize the scene controls",
+      "Dica": "Drag groups to reorder them. Click a group to see its buttons: drag to reorder, or drop on a group on the left to move the button there. The eye hides the button.",
+      "Grupos": "Groups",
+      "ComoFica": "Preview",
+      "Restaurar": "Restore default",
+      "Cancelar": "Close",
+      "Salvar": "Save",
+      "Salvo": "Scene controls organized for everyone.",
+      "SemBarra": "The scene controls are not ready yet. Open a scene and try again."
+    },
+    "Grupo": {
+      "Dica": "Click to see its buttons. Drag to reorder.",
+      "Novo": "New group",
+      "NovoNome": "My modules",
+      "Nome": "Group name",
+      "Apagar": "Delete group",
+      "Vazio": "Drag buttons from other groups here."
+    },
+    "Tipo": {
+      "Botao": "Button",
+      "Alterna": "Toggle",
+      "Ferramenta": "Tool"
+    },
+    "Botao": {
+      "Veio": "from {grupo}",
+      "Fixo": "This tool belongs to its group: it can change position, but not group.",
+      "Esconder": "Hide from the bar",
+      "Mostrar": "Show on the bar",
+      "NaoMuda": "This tool works with its own group and can't change groups. Only buttons and shortcuts can move."
+    }
+  }
+}

@@ -1,0 +1,66 @@
+/* Barra da Mesa — tudo com prefixo bdm- (o CSS de módulo é global no Foundry). */
+
+.bdm-app { --bdm-fundo: #1e1b18; --bdm-fundo2: #2a2520; --bdm-borda: #574a3a; --bdm-texto: #e8dcc4; --bdm-ouro: #c9a45a; --bdm-azul: #5b8fc9; min-width: 720px; min-height: 420px; }
+.bdm-app .window-content { padding: 0; overflow: hidden; background: var(--bdm-fundo); }
+.bdm-raiz { display: flex; flex-direction: column; height: 100%; color: var(--bdm-texto); font-size: 13px; }
+.bdm-raiz button { font-family: inherit; }
+.bdm-sem { align-items: center; justify-content: center; padding: 30px; text-align: center; }
+
+.bdm-dica { margin: 0; padding: 8px 12px; background: var(--bdm-fundo2); border-bottom: 1px solid var(--bdm-borda); font-size: 12px; line-height: 1.45; opacity: .9; }
+.bdm-dica i { color: var(--bdm-ouro); margin-right: 4px; }
+
+.bdm-colunas { flex: 1; min-height: 0; display: grid; grid-template-columns: 250px 1fr 120px; gap: 10px; padding: 10px; }
+.bdm-painel { display: flex; flex-direction: column; min-height: 0; background: #0003; border: 1px solid var(--bdm-borda); border-radius: 6px; padding: 8px; }
+.bdm-painel h4 { margin: 0 0 6px; padding: 0; border: 0; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--bdm-ouro); }
+.bdm-painel h3 { margin: 0 0 8px; padding: 0 0 6px; border-bottom: 1px solid var(--bdm-borda); font-size: 15px; display: flex; gap: 8px; align-items: center; }
+
+.bdm-lista { list-style: none; margin: 0; padding: 0; overflow-y: auto; flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 3px; }
+.bdm-lista li { display: flex; align-items: center; gap: 8px; padding: 5px 8px; border-radius: 4px; background: #3a332b; border: 1px solid transparent; cursor: grab; position: relative; user-select: none; }
+.bdm-lista li:hover { border-color: var(--bdm-borda); }
+.bdm-lista li.bdm-vazio { cursor: default; background: none; border: 1px dashed var(--bdm-borda); justify-content: center; padding: 18px; opacity: .7; }
+.bdm-alca { opacity: .35; font-size: 11px; }
+.bdm-ic { width: 26px; height: 26px; flex: none; display: inline-flex; align-items: center; justify-content: center; border-radius: 4px; background: #111a; border: 1px solid #000; font-size: 13px; }
+.bdm-nome { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: flex; flex-direction: column; line-height: 1.2; }
+.bdm-nome small { font-size: 10.5px; color: var(--bdm-azul); }
+.bdm-cont { font-size: 11px; min-width: 20px; text-align: center; padding: 1px 6px; border-radius: 9px; background: #0006; }
+
+.bdm-grupo.bdm-sel { background: #7a5a2b; border-color: var(--bdm-ouro); }
+.bdm-grupo.bdm-novo .bdm-ic { border-color: var(--bdm-ouro); color: var(--bdm-ouro); }
+.bdm-grupo.bdm-alvo { outline: 2px solid var(--bdm-azul); background: #2b3f57; }
+.bdm-grupo.bdm-proibido { outline: 2px solid #b5241b; cursor: not-allowed; }
+.bdm-lista li.bdm-antes::before, .bdm-lista li.bdm-depois::after { content: ""; position: absolute; left: 4px; right: 4px; height: 3px; border-radius: 2px; background: var(--bdm-azul); }
+.bdm-lista li.bdm-antes::before { top: -3px; }
+.bdm-lista li.bdm-depois::after { bottom: -3px; }
+
+.bdm-botao.bdm-oculto { opacity: .45; }
+.bdm-botao.bdm-oculto .bdm-nome { text-decoration: line-through; }
+.bdm-tipo { font-size: 10px; padding: 1px 6px; border-radius: 3px; white-space: nowrap; }
+.bdm-tipo-botao { background: #2b3f57; }
+.bdm-tipo-alterna { background: #4a3a57; }
+.bdm-tipo-ferramenta { background: #3a3a3a; }
+.bdm-olho, .bdm-cadeado { width: 28px; height: 26px; flex: none; margin: 0; padding: 0; display: inline-flex; align-items: center; justify-content: center; background: none; border: 0; color: var(--bdm-texto); }
+.bdm-olho { cursor: pointer; }
+.bdm-olho:hover { color: var(--bdm-ouro); box-shadow: none; }
+.bdm-cadeado { opacity: .4; }
+
+.bdm-acao, .bdm-rodape button, .bdm-edita .bdm-perigo { width: auto; height: 30px; margin: 6px 0 0; padding: 0 12px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border-radius: 4px; background: #3a332b; border: 1px solid var(--bdm-borda); color: var(--bdm-texto); cursor: pointer; font-size: 12.5px; white-space: nowrap; }
+.bdm-acao:hover, .bdm-rodape button:hover { border-color: var(--bdm-ouro); box-shadow: none; }
+
+.bdm-edita { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--bdm-borda); }
+.bdm-edita label { display: flex; align-items: center; gap: 8px; font-size: 12px; }
+.bdm-edita input[type="text"] { flex: 1; height: 28px; background: #0006; color: var(--bdm-texto); border: 1px solid var(--bdm-borda); border-radius: 3px; padding: 0 6px; }
+.bdm-icones { display: flex; flex-wrap: wrap; gap: 4px; }
+.bdm-icones button { width: 30px; height: 30px; margin: 0; padding: 0; flex: none; display: inline-flex; align-items: center; justify-content: center; background: #3a332b; border: 1px solid var(--bdm-borda); border-radius: 4px; color: var(--bdm-texto); cursor: pointer; }
+.bdm-icones button.bdm-sel { background: #7a5a2b; border-color: var(--bdm-ouro); }
+.bdm-edita .bdm-perigo { align-self: flex-start; margin: 0; color: #f0a8a0; border-color: #6a2a24; }
+
+.bdm-p-previa { align-items: center; }
+.bdm-mini { display: flex; gap: 4px; overflow-y: auto; min-height: 0; }
+.bdm-mini-col { display: flex; flex-direction: column; gap: 3px; }
+.bdm-mini-col span { width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; border-radius: 4px; background: #111; border: 1px solid #000; box-shadow: 0 0 3px #000 inset; font-size: 13px; }
+.bdm-mini-col span.bdm-sel { border-color: var(--bdm-ouro); color: var(--bdm-ouro); }
+
+.bdm-rodape { display: flex; gap: 8px; padding: 0 10px 10px; }
+.bdm-rodape button { margin: 0; }
+.bdm-espaco { flex: 1; }
+.bdm-rodape .bdm-salvar { background: #7a5a2b; border-color: var(--bdm-ouro); color: #fff; }

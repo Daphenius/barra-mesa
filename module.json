@@ -1,0 +1,42 @@
+{
+  "id": "barra-mesa",
+  "title": "Barra da Mesa",
+  "description": "Organize a barra de controles da cena do seu jeito: arraste para mudar a ordem dos grupos e dos botões, leve botões de módulos para o grupo certo (ou para um grupo seu) e esconda o que não usa. Usa só o gancho nativo do Foundry para montar a barra; vale para todos no mundo.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Daphenius",
+      "url": "https://github.com/Daphenius"
+    }
+  ],
+  "url": "https://github.com/Daphenius/barra-mesa",
+  "manifest": "https://github.com/Daphenius/barra-mesa/releases/latest/download/module.json",
+  "download": "https://github.com/Daphenius/barra-mesa/releases/download/v0.1.0/barra-mesa.zip",
+  "license": "https://github.com/Daphenius/barra-mesa/blob/main/LICENSE",
+  "readme": "https://github.com/Daphenius/barra-mesa/blob/main/README.md",
+  "changelog": "https://github.com/Daphenius/barra-mesa/blob/main/CHANGELOG.md",
+  "bugs": "https://github.com/Daphenius/barra-mesa/issues",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.370"
+  },
+  "esmodules": [
+    "scripts/barra.js"
+  ],
+  "styles": [
+    "styles/barra.css"
+  ],
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "flags": {}
+}

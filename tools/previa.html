@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Prévia — Barra da Mesa</title>
+<link rel="stylesheet" href="/fa/css/all.min.css">
+<link rel="stylesheet" href="/styles/barra.css">
+<style>
+  body { margin: 0; width: 1280px; height: 760px; background: radial-gradient(circle at 60% 30%, #4a4236, #1c1914 70%); font-family: "Signika", "DejaVu Sans", sans-serif; overflow: hidden; position: relative; }
+  /* imitação simples da barra de controles do Foundry (duas colunas) */
+  .barra-foundry { position: absolute; left: 10px; top: 14px; display: flex; gap: 4px; }
+  .barra-foundry ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+  .barra-foundry li { width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border-radius: 5px; background: #0b0a0ad9; border: 1px solid #000; color: #ddd; font-size: 15px; box-shadow: 0 0 4px #000; }
+  .barra-foundry li.ativo { border-color: #ff6400; color: #ff9a55; }
+  .barra-foundry .rotulo { position: absolute; top: -12px; left: 0; font-size: 10px; color: #fff9; white-space: nowrap; }
+  #barra-mesa { position: absolute; left: 300px; top: 40px; width: 940px; height: 640px; display: flex; flex-direction: column; background: #1e1b18; border: 1px solid #000; border-radius: 6px; box-shadow: 0 0 24px #000c; overflow: hidden; }
+  .window-header { height: 34px; flex: none; display: flex; align-items: center; gap: 8px; padding: 0 12px; background: #0e0d0c; color: #e8dcc4; font-size: 14px; border-bottom: 1px solid #4a3f30; }
+  .window-header .x { margin-left: auto; opacity: .6; }
+  .window-content { flex: 1; min-height: 0; }
+  .barras { position: absolute; left: 10px; top: 14px; display: flex; gap: 26px; }
+  .barras .barra-foundry { position: relative; left: 0; top: 0; }
+</style></head>
+<body>
+<div class="barras" id="barras"></div>
+<section id="barra-mesa" class="application bdm-app"><header class="window-header"><i class="fa-solid fa-table-columns"></i> <span id="titulo"></span><span class="x"><i class="fa-solid fa-xmark"></i></span></header><div class="window-content"></div></section>
+<script type="module" src="/tools/previa.mjs"></script>
+</body></html>
